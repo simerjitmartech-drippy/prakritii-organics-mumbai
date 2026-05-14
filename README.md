@@ -105,4 +105,4 @@ Share this with anyone who wants to make the switch to organic groceries. 🌿
 
 ---
 
-*© 2025 Prakritii Organics | [prakritii.in](https://prakritii.in) | Mumbai & Navi Mumbai, India*
+*© 2026 Prakritii Organics | [prakritii.in](https://prakritii.in) | Mumbai & Navi Mumbai, India*
